@@ -1,2 +1,2 @@
-{ "name": "Thunder Hammer", "short_name": "HAMR", "start_url": "./index.html", "display": "standalone", "background_color": "#0e0f13", "theme_color": "#0e0f13",
-  "icons": [ { "src": "hamr-icon-c-128.png", "sizes": "128x128", "type": "image/png" }, { "src": "hamr-icon-c-512.png", "sizes": "512x512", "type": "image/png" } ] }
+{ "name": "Thunder Hammer", "short_name": "HAMR", "start_url": "./index.html", "display": "standalone", "background_color": "#0b0d12", "theme_color": "#0b0d12",
+  "icons": [ { "src": "hamr-app-192.png", "sizes": "192x192", "type": "image/png" }, { "src": "hamr-app-512.png", "sizes": "512x512", "type": "image/png" } ] }
