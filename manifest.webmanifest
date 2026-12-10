@@ -1,0 +1,2 @@
+{ "name": "矿锤 HAMR", "short_name": "矿锤", "start_url": "./index.html", "display": "standalone", "background_color": "#0e0f13", "theme_color": "#0e0f13",
+  "icons": [ { "src": "hamr-icon-128.png", "sizes": "128x128", "type": "image/png" }, { "src": "hamr-icon-512.png", "sizes": "512x512", "type": "image/png" } ] }
