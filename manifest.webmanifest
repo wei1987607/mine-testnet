@@ -1,2 +1,2 @@
-{ "name": "雷神之锤 HAMR", "short_name": "雷神之锤", "start_url": "./index.html", "display": "standalone", "background_color": "#0e0f13", "theme_color": "#0e0f13",
+{ "name": "Thunder Hammer", "short_name": "HAMR", "start_url": "./index.html", "display": "standalone", "background_color": "#0e0f13", "theme_color": "#0e0f13",
   "icons": [ { "src": "hamr-icon-c-128.png", "sizes": "128x128", "type": "image/png" }, { "src": "hamr-icon-c-512.png", "sizes": "512x512", "type": "image/png" } ] }

@@ -1,7 +1,7 @@
 {
   "sip": 16,
   "name": "Thunder Hammer",
-  "description": "雷神之锤 Thunder Hammer (HAMR) —— 比特币同款规则（SHA-256d、2100 万总量、21 万块减半）的浏览器挖矿游戏代币。当前为 Stacks 测试网版本，无真实价值。",
+  "description": "Thunder Hammer (HAMR) —— 比特币同款规则（SHA-256d、2100 万总量、21 万块减半）的浏览器挖矿游戏代币。当前为 Stacks 测试网版本，无真实价值。",
   "image": "https://wei1987607.github.io/mine-testnet/hamr-icon-c-512.png",
   "properties": { "symbol": "HAMR", "decimals": 8, "max_supply": "21000000", "network": "stacks-testnet", "website": "https://wei1987607.github.io/mine-testnet/" }
 }
