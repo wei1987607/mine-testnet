@@ -1,25 +1,20 @@
 {
- "versionCode": 10,
- "versionName": "0.2.8-testnet",
+ "versionCode": 11,
+ "versionName": "0.2.9-testnet",
  "released": "2026-12-11",
- "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.2.8-testnet.apk",
- "mirror": "https://github.com/wei1987607/mine-testnet/releases/download/v0.2.8-testnet/ThunderHammer-v0.2.8-testnet.apk",
- "sha256": "37b935b4ad3e8f846191691421db66cc5747dac13b5257867744b8f02c547c1a",
+ "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.2.9-testnet.apk",
+ "sha256": "80c656ee6f7a83d527fe721f12892afefb793e3880ce4b216c7c03ea38875fd0",
  "minAndroid": "8.0",
  "notes_zh": [
-  "新：节点（质押 HAMR，按占比分市场手续费里的节点部分）",
-  "新：「我的 › 转赠」，可填钱包地址或邀请码",
-  "市场手续费改为 1%（0.5% 节点 + 0.5% 平台），旧池子 / 旧挂单可随时取回",
-  "偷矿点下立即有反馈，次数先显示待确认",
-  "锤子升级与皮肤 50% 销毁、二手锤手续费全部销毁；皮肤改为只用 HAMR 购买",
-  "新图标、挖矿首页新外观、聊天消息可一键翻译"
+  "挖矿首页常驻显示奖励池和矿工人数",
+  "富矿脉挖矿中也能看到并一键去抢，显示可抢的奖池份额；未开启时显示还差几块",
+  "抢矿过程和结果即时显示（已提交、等待上链、抢到 / 被别人抢先 / 冷却中）",
+  "「我的」页去掉重复的领取按钮，统一在挖矿首页领取"
  ],
  "notes_en": [
-  "New: Nodes (stake HAMR to share the node part of market fees)",
-  "New: Me › Gift, by wallet address or invite code",
-  "Market fee is now 1% (0.5% nodes + 0.5% platform); old pools / orders can be withdrawn any time",
-  "Raids give instant feedback and show the pending count",
-  "Hammer upgrades and skins burn 50%, used-hammer fees are burned in full; skins are now HAMR-only",
-  "New icon, refreshed Mine page, one-tap translation for chat messages"
+  "The Mine page now always shows the reward pool and the number of miners",
+  "Rich vein is visible and grabbable while mining, with the share of the pool it pays; when closed it shows blocks until the next one",
+  "Grab progress and results show instantly (submitted, confirming, won / someone was faster / cooldown)",
+  "Removed the duplicate Claim button from Me; claim from the Mine page"
  ]
 }
