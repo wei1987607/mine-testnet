@@ -1,17 +1,25 @@
 {
- "versionCode": 9,
- "versionName": "0.2.7-testnet",
+ "versionCode": 10,
+ "versionName": "0.2.8-testnet",
  "released": "2026-12-11",
- "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.2.7-testnet.apk",
- "mirror": "https://github.com/wei1987607/mine-testnet/releases/download/v0.2.7-testnet/ThunderHammer-v0.2.7-testnet.apk",
- "sha256": "ce9c33210ab4a520258b52656fdebe51a3df650d3dec2428860bdcb1bc2559eb",
+ "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.2.8-testnet.apk",
+ "mirror": "https://github.com/wei1987607/mine-testnet/releases/download/v0.2.8-testnet/ThunderHammer-v0.2.8-testnet.apk",
+ "sha256": "37b935b4ad3e8f846191691421db66cc5747dac13b5257867744b8f02c547c1a",
  "minAndroid": "8.0",
  "notes_zh": [
-  "修复：挖矿首页出块后页面一跳一跳（出块后不再闪回「未开始」，下面的卡片不再上下跳）",
-  "挖矿首页「偷矿」入口、App 内更新检查（v0.2.6）"
+  "新：节点（质押 HAMR，按占比分市场手续费里的节点部分）",
+  "新：「我的 › 转赠」，可填钱包地址或邀请码",
+  "市场手续费改为 1%（0.5% 节点 + 0.5% 平台），旧池子 / 旧挂单可随时取回",
+  "偷矿点下立即有反馈，次数先显示待确认",
+  "锤子升级与皮肤 50% 销毁、二手锤手续费全部销毁；皮肤改为只用 HAMR 购买",
+  "新图标、挖矿首页新外观、聊天消息可一键翻译"
  ],
  "notes_en": [
-  "Fix: the Mine page no longer jumps after each block (no more flash back to \"Not started\" between blocks)",
-  "Raid entry on the Mine page and in-app update check (v0.2.6)"
+  "New: Nodes (stake HAMR to share the node part of market fees)",
+  "New: Me › Gift, by wallet address or invite code",
+  "Market fee is now 1% (0.5% nodes + 0.5% platform); old pools / orders can be withdrawn any time",
+  "Raids give instant feedback and show the pending count",
+  "Hammer upgrades and skins burn 50%, used-hammer fees are burned in full; skins are now HAMR-only",
+  "New icon, refreshed Mine page, one-tap translation for chat messages"
  ]
 }
