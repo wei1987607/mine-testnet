@@ -1,0 +1,21 @@
+{
+ "versionCode": 8,
+ "versionName": "0.2.6-testnet",
+ "released": "2026-12-11",
+ "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.2.6-testnet.apk",
+ "mirror": "https://github.com/wei1987607/mine-testnet/releases/download/v0.2.6-testnet/ThunderHammer-v0.2.6-testnet.apk",
+ "sha256": "cfa1cb1c8b9680c0056e9a2d07de05611ecaf379577caa2a76ef2e3e5d683840",
+ "minAndroid": "8.0",
+ "notes_zh": [
+  "挖矿首页新增「偷矿」入口，一键打开偷矿列表",
+  "「我的」页销毁说明默认折叠，点标题展开",
+  "App 启动时自动检查新版本",
+  "聊天红包与「从交易所充值」说明（v0.2.5）"
+ ],
+ "notes_en": [
+  "New Raid entry on the Mine page opens the raid list in one tap",
+  "Burn mechanics on Me is folded by default; tap to expand",
+  "The app now checks for updates at launch",
+  "Chat red packets and the exchange deposit guide (v0.2.5)"
+ ]
+}
