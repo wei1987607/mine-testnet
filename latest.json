@@ -1,23 +1,17 @@
 {
- "versionCode": 15,
- "versionName": "0.3.3-testnet",
+ "versionCode": 16,
+ "versionName": "0.3.4-testnet",
  "released": "2026-12-12",
- "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.3-testnet.apk",
- "mirror": "https://wei1987607.github.io/mine-testnet/app/ThunderHammer-v0.3.3-testnet.apk",
- "sha256": "83a5cff9041dcb6590c75498bbaa37c2d1699755ead2d00c44aca139fc98f391",
+ "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.4-testnet.apk",
+ "mirror": "https://wei1987607.github.io/mine-testnet/app/ThunderHammer-v0.3.4-testnet.apk",
+ "sha256": "2b14c43ddea4211b1066ee275c0e9f90068326ecce3584a404e18de5dbaff0e4",
  "minAndroid": "8.0",
  "notes_zh": [
-  "注册更简单：默认只显示邮箱 + 密码，三步就能开始挖；比特币钱包登录收进「更多登录方式」",
-  "邀请链接自动填好邀请码（网页 ?ref= 参数；安卓 App 支持 hamr://invite 深链，也可直接粘贴整条邀请链接）",
-  "新账户不需要先有 STX：注册上链、绑定邀请人、领木锤、挖矿提交等网络费由平台代付；代付不可用时自动改为自付并提示",
-  "市场：HAMR/STX 交易对关闭（已有挂单可撤单、已有流动性可取回，提币不受影响）；市价单改为直接吃订单簿挂单；资金池未开放时兑换页提示改用现货挂单",
-  "聊天：不在聊天页时聊天图标显示未读红点，有新消息响一声提示音（自己发的不响），可在「我的 › 聊天设置」关闭"
+  "新增「主网迁移说明」公告：首次打开或升级后弹出一次，可关闭；之后可在「我的 › 关于 › 主网迁移说明」随时查看，中英文随界面语言",
+  "包含 v0.3.3 全部更新：注册三步开挖、邀请链接自动填码、新账户网络费代付、HAMR/STX 交易对关闭、市价单直接吃订单簿挂单、聊天未读红点和提示音"
  ],
  "notes_en": [
-  "Easier sign-up: just email + password, three steps to start mining; Bitcoin-wallet login moved under \"More options\"",
-  "Invite links fill in the invite code automatically (?ref= on the website; the Android app supports hamr://invite deep links, and you can paste a whole invite link)",
-  "New accounts don't need STX first: network fees for sign-up, binding the inviter, claiming the Wooden Hammer and submitting blocks are covered; if that's unavailable you pay the fee yourself, with a notice",
-  "Market: the HAMR/STX pair is closed (existing orders can still be cancelled and existing liquidity withdrawn; withdrawals unaffected); market orders now fill order-book orders directly; Swap shows a notice to use Spot orders while pools aren't open",
-  "Chat: a red unread badge on the Chat icon when you're elsewhere, plus a short sound for new messages from others (not your own); turn it off in Me › Chat settings"
+  "New \"Mainnet migration\" notice: shown once on first open or after updating, and can be closed; read it again any time under Me › About › Mainnet migration, in your interface language",
+  "Includes everything from v0.3.3: three-step sign-up, invite-link code autofill, covered network fees for new accounts, HAMR/STX pair closed, market orders fill the order book directly, chat unread badge and sound"
  ]
 }
