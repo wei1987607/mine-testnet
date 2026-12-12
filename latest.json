@@ -1,20 +1,21 @@
 {
- "versionCode": 11,
- "versionName": "0.2.9-testnet",
- "released": "2026-12-11",
- "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.2.9-testnet.apk",
- "sha256": "80c656ee6f7a83d527fe721f12892afefb793e3880ce4b216c7c03ea38875fd0",
+ "versionCode": 12,
+ "versionName": "0.3.0-testnet",
+ "released": "2026-12-12",
+ "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.0-testnet.apk",
+ "mirror": "https://wei1987607.github.io/mine-testnet/app/ThunderHammer-v0.3.0-testnet.apk",
+ "sha256": "4fa960954481100dfa9846d65078c2f0b497380dce31f32906c949e10baaed18",
  "minAndroid": "8.0",
  "notes_zh": [
-  "挖矿首页常驻显示奖励池和矿工人数",
-  "富矿脉挖矿中也能看到并一键去抢，显示可抢的奖池份额；未开启时显示还差几块",
-  "抢矿过程和结果即时显示（已提交、等待上链、抢到 / 被别人抢先 / 冷却中）",
-  "「我的」页去掉重复的领取按钮，统一在挖矿首页领取"
+  "新增底部导航「商城」：所有花 HAMR 的地方集中在一处，写清用途、价格和费用去向",
+  "新增赛季通行证（每月一期）：完成挖矿任务解锁专属称号、头像框和赛季锤子皮肤，只给外观不给代币",
+  "新增聊天全服喇叭和消息置顶 1 小时，付款全部销毁",
+  "道具上线：改名卡、彩色气泡、红包封面"
  ],
  "notes_en": [
-  "The Mine page now always shows the reward pool and the number of miners",
-  "Rich vein is visible and grabbable while mining, with the share of the pool it pays; when closed it shows blocks until the next one",
-  "Grab progress and results show instantly (submitted, confirming, won / someone was faster / cooldown)",
-  "Removed the duplicate Claim button from Me; claim from the Mine page"
+  "New Shop tab: every way to spend HAMR in one place, with what it does, its price and where the fee goes",
+  "New monthly season pass: mining goals unlock an exclusive title, avatar frame and season hammer skin (looks only, no tokens)",
+  "New chat server horn and 1-hour message pin; the payment is burned in full",
+  "Items are live: rename card, color bubble, red packet covers"
  ]
 }
