@@ -1,19 +1,25 @@
 {
- "versionCode": 18,
- "versionName": "0.3.6-testnet",
+ "versionCode": 19,
+ "versionName": "0.3.7-testnet",
  "released": "2026-12-12",
- "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.6-testnet.apk",
- "mirror": "https://wei1987607.github.io/mine-testnet/app/ThunderHammer-v0.3.6-testnet.apk",
- "sha256": "51ae12fe7372b82966265cae1fa241d9c992b0792d4d109083ac5f9d9ddde881",
+ "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.7-testnet.apk",
+ "mirror": "https://wei1987607.github.io/mine-testnet/app/ThunderHammer-v0.3.7-testnet.apk",
+ "sha256": "c539ab8c1511fb325b1566f40ea2596fe39d9ed6cd32823b7d0cbfa0ef19bfc1",
  "minAndroid": "8.0",
  "notes_zh": [
-  "网页版新增手机端引导：安卓浏览器注册 / 首次登录后提示下载 App（挖矿更稳），iPhone / iPad 提示「添加到主屏幕」，只弹一次；之后在「我的 › 手机 App」随时找到",
-  "适配 iPhone / iPad Safari：修复部分网络情况下注册卡在第一步；补上主屏幕图标与全屏打开，刘海屏、横屏、底部手势条留出安全区；老版本 iOS 也能正常启动",
-  "「我的 › 关于」版本号显示修正"
+  "v4 升级：旧 HAMR 已按 2026-12-12 21:40 的链上快照自动等量换成新 HAMR，不用签名；旧合约原样保留，旧节点 / 旧池子 / 旧挂单里的资产在「我的 › v4 升级与旧版资产」本人取回",
+  "锤子：每人最多 20 把，装备 1 把挖矿；新增耐久（每出 1 块扣 1，低于 20% 只得一半，0 时维修，费用 100% 销毁）、锻造（两把同级合成高一级）、买新木锤 30 HAMR",
+  "节点即矿池：最低 4,000 HAMR、不封顶、最多 2,100 个；玩家可加入 / 退出矿池，出块自动计入矿池赛季排名",
+  "钱包新增「交易记录」：转出、收款、挖矿、交易分类，北京时间",
+  "聊天：表情选中后自动收起面板；群规提示改为「不能发站外链接和私人联系方式」",
+  "修复：网络费代付覆盖全部 v4 操作；玩家数据读取、挂单与旧资产页加载更快更稳"
  ],
  "notes_en": [
-  "New mobile tips on the website: after signing up or first logging in, Android browsers suggest the app (steadier mining) and iPhone / iPad suggest \"Add to Home Screen\", shown once; find it any time under Me › Mobile app",
-  "iPhone / iPad Safari support: fixed sign-up getting stuck at the first step on some networks; added a Home Screen icon and full-screen launch, and safe areas for the notch, landscape and the home indicator; older iOS versions start normally",
-  "Fixed the version number shown under Me › About"
+  "v4 upgrade: old HAMR was swapped 1:1 into new HAMR from the on-chain snapshot of 2026-12-12 21:40 (UTC+8), no signature needed; the old contracts stay, and you take back assets in old nodes / pools / orders yourself under Me › v4 upgrade & old assets",
+  "Hammers: up to 20 per player, 1 equipped for mining; new durability (1 point per block, half rewards below 20%, repair at 0 with a 100% burned fee), forging (two same-level hammers into the next level), and new Wooden Hammers for 30 HAMR",
+  "Nodes are now mining pools: minimum 4,000 HAMR, no cap, up to 2,100 pools; join or leave a pool, and your blocks count toward its season ranking automatically",
+  "New wallet Transactions page: sent, received, mining and trades, in Beijing time (UTC+8)",
+  "Chat: the emoji panel closes after you pick one; the group rule now reads \"no off-site links or personal contact details\"",
+  "Fixes: network fees are covered for all v4 actions; player data, listings and the old-assets page load faster and more reliably"
  ]
 }
