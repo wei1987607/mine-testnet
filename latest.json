@@ -1,21 +1,21 @@
 {
- "versionCode": 12,
- "versionName": "0.3.0-testnet",
+ "versionCode": 13,
+ "versionName": "0.3.1-testnet",
  "released": "2026-12-12",
- "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.0-testnet.apk",
- "mirror": "https://wei1987607.github.io/mine-testnet/app/ThunderHammer-v0.3.0-testnet.apk",
- "sha256": "4fa960954481100dfa9846d65078c2f0b497380dce31f32906c949e10baaed18",
+ "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.1-testnet.apk",
+ "mirror": "https://wei1987607.github.io/mine-testnet/app/ThunderHammer-v0.3.1-testnet.apk",
+ "sha256": "74cdd2eb5d0053279775edd4787cf91cd9f2b305ad56ecdcd63d7a389b142a87",
  "minAndroid": "8.0",
  "notes_zh": [
-  "新增底部导航「商城」：所有花 HAMR 的地方集中在一处，写清用途、价格和费用去向",
-  "新增赛季通行证（每月一期）：完成挖矿任务解锁专属称号、头像框和赛季锤子皮肤，只给外观不给代币",
-  "新增聊天全服喇叭和消息置顶 1 小时，付款全部销毁",
-  "道具上线：改名卡、彩色气泡、红包封面"
+  "创世锤活动：前 1,000 名出块矿工（按第 1 块先后排名，老矿工同样计入）免费领取专属称号「创世矿工」和「创世锤」皮肤，商城和挖矿页可查看剩余名额并一键领取",
+  "邀请升级：复制按钮改为复制一段可直接转发的邀请文案（带你的链接）",
+  "新增邀请二维码，可「保存图片」生成分享卡片",
+  "群聊名牌显示「创世矿工 #排名」称号"
  ],
  "notes_en": [
-  "New Shop tab: every way to spend HAMR in one place, with what it does, its price and where the fee goes",
-  "New monthly season pass: mining goals unlock an exclusive title, avatar frame and season hammer skin (looks only, no tokens)",
-  "New chat server horn and 1-hour message pin; the payment is burned in full",
-  "Items are live: rename card, color bubble, red packet covers"
+  "Genesis Hammer campaign: the first 1,000 miners (ranked by when they found their first block; existing miners count) can claim the exclusive \"Genesis Hammerer\" title and the Genesis hammer skin for free. See slots left and claim in the Shop and on the Mine page",
+  "Invites: the copy button now copies a ready-to-forward invite message with your link",
+  "New invite QR code with \"Save image\" to create a share card",
+  "Chat name tags show the \"Genesis Hammerer #rank\" title"
  ]
 }
