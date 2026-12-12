@@ -1,25 +1,25 @@
 {
- "versionCode": 19,
- "versionName": "0.3.7-testnet",
- "released": "2026-12-12",
- "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.7-testnet.apk",
- "mirror": "https://wei1987607.github.io/mine-testnet/app/ThunderHammer-v0.3.7-testnet.apk",
- "sha256": "c539ab8c1511fb325b1566f40ea2596fe39d9ed6cd32823b7d0cbfa0ef19bfc1",
+ "versionCode": 20,
+ "versionName": "0.3.8-testnet",
+ "released": "2026-12-13",
+ "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.8-testnet.apk",
+ "mirror": "https://wei1987607.github.io/mine-testnet/app/ThunderHammer-v0.3.8-testnet.apk",
+ "sha256": "24863c5a3faa79157c5ca99820630c5e1183c9e2054207a5ef32f7230ab420af",
  "minAndroid": "8.0",
  "notes_zh": [
-  "v4 升级：旧 HAMR 已按 2026-12-12 21:40 的链上快照自动等量换成新 HAMR，不用签名；旧合约原样保留，旧节点 / 旧池子 / 旧挂单里的资产在「我的 › v4 升级与旧版资产」本人取回",
-  "锤子：每人最多 20 把，装备 1 把挖矿；新增耐久（每出 1 块扣 1，低于 20% 只得一半，0 时维修，费用 100% 销毁）、锻造（两把同级合成高一级）、买新木锤 30 HAMR",
-  "节点即矿池：最低 4,000 HAMR、不封顶、最多 2,100 个；玩家可加入 / 退出矿池，出块自动计入矿池赛季排名",
-  "钱包新增「交易记录」：转出、收款、挖矿、交易分类，北京时间",
-  "聊天：表情选中后自动收起面板；群规提示改为「不能发站外链接和私人联系方式」",
-  "修复：网络费代付覆盖全部 v4 操作；玩家数据读取、挂单与旧资产页加载更快更稳"
+  "首页改版：竖版风暴夜矿场主视觉，6 款新锤子外观（Lv1–Lv5 + 预留 Lv6），挥锤特效随等级增强：Lv1–3 火花熔岩，Lv4 短电弧，Lv5 金色落雷",
+  "锤子皮肤改为锤头色调叠加 + 火花换色",
+  "底部「商城」改名「工坊」：只放挖矿相关（维修、锻造、新锤、矿车扩容、护盾、赛季通行证、开矿池）",
+  "喇叭、置顶、改名卡、彩色气泡、红包封面挪到「聊天 › 道具」，价格与用途不变",
+  "聊天页重新排版：自己的消息在右、别人的在左带头像昵称，同一人连续发言合并，每隔几分钟显示一次时间；「翻译」收进点按消息后的菜单",
+  "输入框右侧新增「+」：图片、拍照、红包；图片可选择、拍照并本地压缩预览，发送功能下一版开放"
  ],
  "notes_en": [
-  "v4 upgrade: old HAMR was swapped 1:1 into new HAMR from the on-chain snapshot of 2026-12-12 21:40 (UTC+8), no signature needed; the old contracts stay, and you take back assets in old nodes / pools / orders yourself under Me › v4 upgrade & old assets",
-  "Hammers: up to 20 per player, 1 equipped for mining; new durability (1 point per block, half rewards below 20%, repair at 0 with a 100% burned fee), forging (two same-level hammers into the next level), and new Wooden Hammers for 30 HAMR",
-  "Nodes are now mining pools: minimum 4,000 HAMR, no cap, up to 2,100 pools; join or leave a pool, and your blocks count toward its season ranking automatically",
-  "New wallet Transactions page: sent, received, mining and trades, in Beijing time (UTC+8)",
-  "Chat: the emoji panel closes after you pick one; the group rule now reads \"no off-site links or personal contact details\"",
-  "Fixes: network fees are covered for all v4 actions; player data, listings and the old-assets page load faster and more reliably"
+  "New home screen: a tall stormy-night mine scene, six new hammer looks (Lv1–Lv5, Lv6 reserved), and strike effects that grow with level: sparks and lava for Lv1–3, a short arc at Lv4, golden lightning at Lv5",
+  "Hammer skins now tint the hammer head and recolor the sparks",
+  "The Shop tab is now the Workshop, with mining items only: repair, forge, new hammer, cart upgrade, shield, season pass, open a pool",
+  "Horn, pin, rename card, color bubble and red packet covers moved to Chat › Items; prices and effects unchanged",
+  "Chat redesign: your messages on the right, others on the left with avatar and name, consecutive messages grouped, a time stamp every few minutes; Translate moved into the message menu",
+  "New + button next to the input: Photos, Camera, Red packet; photos can be picked or taken and are compressed and previewed on your device, sending opens in the next version"
  ]
 }
