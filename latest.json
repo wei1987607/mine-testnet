@@ -1,21 +1,17 @@
 {
- "versionCode": 13,
- "versionName": "0.3.1-testnet",
+ "versionCode": 14,
+ "versionName": "0.3.2-testnet",
  "released": "2026-12-12",
- "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.1-testnet.apk",
- "mirror": "https://wei1987607.github.io/mine-testnet/app/ThunderHammer-v0.3.1-testnet.apk",
- "sha256": "74cdd2eb5d0053279775edd4787cf91cd9f2b305ad56ecdcd63d7a389b142a87",
+ "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.2-testnet.apk",
+ "mirror": "https://wei1987607.github.io/mine-testnet/app/ThunderHammer-v0.3.2-testnet.apk",
+ "sha256": "1dc3eed5f4f7fb982f50ea58bff28bb5fd22270007ed694ba24726ea24246bb2",
  "minAndroid": "8.0",
  "notes_zh": [
-  "创世锤活动：前 1,000 名出块矿工（按第 1 块先后排名，老矿工同样计入）免费领取专属称号「创世矿工」和「创世锤」皮肤，商城和挖矿页可查看剩余名额并一键领取",
-  "邀请升级：复制按钮改为复制一段可直接转发的邀请文案（带你的链接）",
-  "新增邀请二维码，可「保存图片」生成分享卡片",
-  "群聊名牌显示「创世矿工 #排名」称号"
+  "费用说明文案精简：商城、升级、皮肤、通行证、偷矿 / 护盾、提币、转赠等页面和确认框只写费率和销毁部分，表述更简洁",
+  "费率和链上规则均未改变"
  ],
  "notes_en": [
-  "Genesis Hammer campaign: the first 1,000 miners (ranked by when they found their first block; existing miners count) can claim the exclusive \"Genesis Hammerer\" title and the Genesis hammer skin for free. See slots left and claim in the Shop and on the Mine page",
-  "Invites: the copy button now copies a ready-to-forward invite message with your link",
-  "New invite QR code with \"Save image\" to create a share card",
-  "Chat name tags show the \"Genesis Hammerer #rank\" title"
+  "Simpler fee wording: the Shop, upgrades, skins, season pass, raid / shield, withdraw and gift pages and confirm dialogs now state just the rate and the burned part",
+  "Fee rates and on-chain rules are unchanged"
  ]
 }
