@@ -2,11 +2,11 @@
 
 Official site: https://hamr.pages.dev/ (the old https://wei1987607.github.io/mine-testnet/ keeps working)
 
-Latest: **ThunderHammer-v0.3.2-testnet.apk** (versionCode 14, versionName 0.3.2-beta)
-- https://hamr.pages.dev/app/ThunderHammer-v0.3.2-testnet.apk
-SHA-256: `1dc3eed5f4f7fb982f50ea58bff28bb5fd22270007ed694ba24726ea24246bb2`
-Signing certificate SHA-256: `0d:b1:81:96:71:64:a3:a9:b6:5e:0d:b0:b4:98:5e:08:3c:55:22:78:90:b5:81:7e:60:7a:a7:22:9f:ec:27:13` (same key as v0.2.0–v0.3.1, installs as an update)
+Latest: **ThunderHammer-v0.3.3-testnet.apk** (versionCode 15, versionName 0.3.3-beta)
+- https://hamr.pages.dev/app/ThunderHammer-v0.3.3-testnet.apk
+SHA-256: `83a5cff9041dcb6590c75498bbaa37c2d1699755ead2d00c44aca139fc98f391`
+Signing certificate SHA-256: `0d:b1:81:96:71:64:a3:a9:b6:5e:0d:b0:b4:98:5e:08:3c:55:22:78:90:b5:81:7e:60:7a:a7:22:9f:ec:27:13` (same key as v0.2.0–v0.3.2, installs as an update)
 
-Previous: ThunderHammer-v0.3.1-testnet.apk, ThunderHammer-v0.3.0-testnet.apk, ThunderHammer-v0.2.9-testnet.apk, ThunderHammer-v0.2.8-testnet.apk, ThunderHammer-v0.2.7-testnet.apk, ThunderHammer-v0.2.6-testnet.apk, ThunderHammer-v0.2.5-testnet.apk, ThunderHammer-v0.2.4-testnet.apk, ThunderHammer-v0.2.3-testnet.apk, ThunderHammer-v0.2.2-testnet.apk, ThunderHammer-v0.2.1-testnet.apk, HAMR-ThunderHammer-v0.2.0-testnet.apk
+Previous: ThunderHammer-v0.3.2-testnet.apk, ThunderHammer-v0.3.1-testnet.apk, ThunderHammer-v0.3.0-testnet.apk, ThunderHammer-v0.2.9-testnet.apk, ThunderHammer-v0.2.8-testnet.apk, ThunderHammer-v0.2.7-testnet.apk, ThunderHammer-v0.2.6-testnet.apk, ThunderHammer-v0.2.5-testnet.apk, ThunderHammer-v0.2.4-testnet.apk, ThunderHammer-v0.2.3-testnet.apk, ThunderHammer-v0.2.2-testnet.apk, ThunderHammer-v0.2.1-testnet.apk, HAMR-ThunderHammer-v0.2.0-testnet.apk
 
 Stacks testnet only. Test tokens have no value; contracts are unaudited; not intended for users in mainland China or any other prohibited region. See https://github.com/wei1987607/mine-testnet/releases
