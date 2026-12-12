@@ -1,23 +1,19 @@
 {
- "versionCode": 17,
- "versionName": "0.3.5-testnet",
+ "versionCode": 18,
+ "versionName": "0.3.6-testnet",
  "released": "2026-12-12",
- "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.5-testnet.apk",
- "mirror": "https://wei1987607.github.io/mine-testnet/app/ThunderHammer-v0.3.5-testnet.apk",
- "sha256": "a3e37d8e9ca52b4bf6813b4a0296e78cfaf6db8085fa59bf2ddd29487a959e76",
+ "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.6-testnet.apk",
+ "mirror": "https://wei1987607.github.io/mine-testnet/app/ThunderHammer-v0.3.6-testnet.apk",
+ "sha256": "51ae12fe7372b82966265cae1fa241d9c992b0792d4d109083ac5f9d9ddde881",
  "minAndroid": "8.0",
  "notes_zh": [
-  "修复挖矿 / 领取卡住、提示「待确认的交易太多」：交易序号一律取链上已执行的下一个，每个账户同时只有 1 笔待确认，之前跳号卡住的账户升级后会自动补上继续挖",
-  "网络费代付更稳：本块已被别人挖到时直接挖下一块，不再改为自付；网络繁忙时自动重试（有 STX 才改为自付）；零 STX 账户全程免网络费，领取一键直接领",
-  "修复部分手机顶部被状态栏遮住（铃铛、语言切换、Logo），底部导航避开手势条",
-  "修复旧版 Android System WebView 打开黑屏：兼容更老的内核，仍无法启动时显示中英文提示和重试按钮",
-  "更省流量：App 在后台或页面隐藏时停止刷新和聊天轮询（后台挖矿不受影响），未读检查改为每分钟一次"
+  "网页版新增手机端引导：安卓浏览器注册 / 首次登录后提示下载 App（挖矿更稳），iPhone / iPad 提示「添加到主屏幕」，只弹一次；之后在「我的 › 手机 App」随时找到",
+  "适配 iPhone / iPad Safari：修复部分网络情况下注册卡在第一步；补上主屏幕图标与全屏打开，刘海屏、横屏、底部手势条留出安全区；老版本 iOS 也能正常启动",
+  "「我的 › 关于」版本号显示修正"
  ],
  "notes_en": [
-  "Fixed mining / claiming getting stuck with \"too many pending transactions\": each transaction now uses the next nonce after the last confirmed one, one pending transaction per account at a time; accounts stuck on a skipped nonce fill the gap automatically after updating",
-  "Steadier covered fees: if someone else mines the block first, the app moves straight on to the next block instead of paying the fee itself; when the network is busy it retries automatically (and only pays itself if you hold STX); zero-STX accounts never pay fees, and claiming is one tap",
-  "Fixed the top bar (bell, language switch, logo) sitting under the status bar on some phones; the bottom bar now clears the gesture bar",
-  "Fixed a black screen on old Android System WebView versions: the app now supports older engines, and shows a bilingual notice with a Retry button if it still can't start",
-  "Uses less data: refreshes and chat polling stop while the app is in the background or hidden (background mining is unaffected); the unread check now runs once a minute"
+  "New mobile tips on the website: after signing up or first logging in, Android browsers suggest the app (steadier mining) and iPhone / iPad suggest \"Add to Home Screen\", shown once; find it any time under Me › Mobile app",
+  "iPhone / iPad Safari support: fixed sign-up getting stuck at the first step on some networks; added a Home Screen icon and full-screen launch, and safe areas for the notch, landscape and the home indicator; older iOS versions start normally",
+  "Fixed the version number shown under Me › About"
  ]
 }
