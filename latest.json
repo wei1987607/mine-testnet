@@ -1,23 +1,27 @@
 {
- "versionCode": 25,
+ "versionCode": 26,
  "minCode": 24,
- "versionName": "0.3.10-testnet",
+ "versionName": "0.3.11-testnet",
  "released": "2026-12-13",
- "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.10-testnet.apk",
- "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.10-testnet.apk",
- "sha256": "c431ffac5b329b0917ae1f64f289cf382d5005ff844059223532ce6428714513",
+ "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.11-testnet.apk",
+ "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.11-testnet.apk",
+ "sha256": "ef747196a3f8db9d63fea7a03b331a78871a0f91675258a50a765c3abe7e4cbc",
  "minAndroid": "8.0",
  "notes_zh": [
-  "测试网版本：「我的」页去掉重复入口，列表更清爽",
-  "「节点矿池」拆成「矿池」和「节点」两个入口：矿池组队比出块，节点质押分手续费",
-  "谷歌验证（两步验证，可选）移到「我的 › 安全与备份」最前面，更好找",
-  "修复：挖矿页中央提示框有时一直不消失；现在会按字数自动消失，点一下也能关"
+  "测试网版本：抢矿车（偷矿）窗口延长到约 30 个区块，倒计时按链上实际出块时间显示，不再按固定秒数估算",
+  "二手锤子显示耐久度；购买前会重新核对链上耐久和价格，有变化先提醒你",
+  "挖矿页新增「全网算力」和「下次调难度」预测（估算）",
+  "「我的 › 官方社区」新增官方 X（@HAMR_Network）和 Telegram 频道入口，点一下直接打开",
+  "提币页规则说明更清楚（新地址冷却、大额排队 1 小时、不支持 Memo）；收款记录里对方付的网络费不再显示成你的手续费",
+  "谷歌验证（两步验证，可选）在「我的 › 安全与备份」里开启"
  ],
  "notes_en": [
-  "Testnet build: duplicate entries removed from the Me tab",
-  "\"Node pool\" is now two entries, Mining pools and Nodes: pools team up to race for blocks; nodes stake for a share of fees",
-  "Google Authenticator (2-step, optional) moved to the top of Me › Security & backup so it's easier to find",
-  "Fixed: the message in the middle of the Mine screen could get stuck; it now closes on its own based on length, or with a tap"
+  "Testnet build: the cart raid window is now about 30 blocks, and the countdown follows the actual on-chain block time instead of a fixed estimate",
+  "Second-hand hammers now show durability; before you buy, the app re-checks durability and price on-chain and warns you if anything changed",
+  "The Mine tab now shows network hash rate and the next difficulty change (estimates)",
+  "New in Me › Official community: our official X (@HAMR_Network) and Telegram channel, one tap to open",
+  "Clearer withdrawal rules (new-address cooldown, 1-hour queue for large amounts, no Memo); incoming payments no longer show the sender's fee as yours",
+  "Google Authenticator (2-step, optional) is turned on in Me › Security & backup"
  ],
- "sig": "763555a78af44477c64defe2f4bea06b38b212e7368633de489edc0d4bc7a0a9ac897aa35436954f6b24e8a000536fa459ad50c59cf3b4e7f93c3293bad2ab0b"
+ "sig": "092f68fe75c0a2a3b500d2fc06a6c6240049f684e7f28f2183a1498f49a0a171bbbd58e472dcb46ddb867976547207cfe6d78ce5bbbdd7bccb4536f0c9584f0d"
 }
