@@ -1,21 +1,17 @@
 {
- "versionCode": 21,
- "versionName": "0.3.8.1-testnet",
+ "versionCode": 22,
+ "versionName": "0.3.8.2-testnet",
  "released": "2026-12-13",
- "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.8.1-testnet.apk",
- "mirror": "https://wei1987607.github.io/mine-testnet/app/ThunderHammer-v0.3.8.1-testnet.apk",
- "sha256": "e843325e522d8fd175d55908fb7802bd073c92c5da3d61be964e9b071f420e85",
+ "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.8.2-testnet.apk",
+ "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.8.2-testnet.apk",
+ "sha256": "8ef4a2e338a6de284a6f97e8c2331ab2d834c1f6839a15eaa6da38aad6e11507",
  "minAndroid": "8.0",
  "notes_zh": [
-  "市场 › 锤子市场：Lv1–Lv5 每张等级卡都能「购买」新锤子（已有锤子也能买第二把；Lv2–Lv5 自动买新木锤再逐级升级，中途失败可从当前等级继续）",
-  "修复工坊「赛季通行证」一直显示读取中、无法购买的问题",
-  "修复「一键领取」对无效矿车反复提交导致领取失败的问题",
-  "精简界面：去掉旧版资产页、比特币主链资产页、「即将开放」占位和暂不可用的入口"
+  "适配 Stacks 数据接口更新：修复余额显示为 0、误报「HAMR 余额不足」的问题",
+  "交易状态、挖矿记录和钱包记录改用新的数据接口，其他功能不变"
  ],
  "notes_en": [
-  "Market › Hammers: every level card (Lv1–Lv5) now has a Buy button — buy a second hammer even if you already own one (Lv2–Lv5 buys a new Wooden Hammer and upgrades it step by step; if a step fails you can continue from the current level)",
-  "Fixed the Workshop season pass stuck on loading and unable to buy",
-  "Fixed Claim all repeatedly submitting invalid carts",
-  "Cleaner app: removed the old-assets page, the Bitcoin L1 page, coming-soon placeholders and unavailable entries"
+  "Updated for the Stacks data API change: fixes balances showing 0 and false \"not enough HAMR\" errors",
+  "Transaction status, mining records and wallet history now use the new data endpoints; everything else is unchanged"
  ]
 }
