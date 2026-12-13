@@ -1,17 +1,25 @@
 {
- "versionCode": 22,
- "versionName": "0.3.8.2-testnet",
+ "versionCode": 24,
+ "minCode": 24,
+ "versionName": "0.3.9-testnet",
  "released": "2026-12-13",
- "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.8.2-testnet.apk",
- "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.8.2-testnet.apk",
- "sha256": "8ef4a2e338a6de284a6f97e8c2331ab2d834c1f6839a15eaa6da38aad6e11507",
+ "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.9-testnet.apk",
+ "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.9-testnet.apk",
+ "sha256": "2552bd70d050a33a84814a06d1698f1b868e5a15d9993943e12c9b7e97938688",
  "minAndroid": "8.0",
  "notes_zh": [
-  "适配 Stacks 数据接口更新：修复余额显示为 0、误报「HAMR 余额不足」的问题",
-  "交易状态、挖矿记录和钱包记录改用新的数据接口，其他功能不变"
+  "测试网升级：游戏合约已换到新版本，钱包余额、锤子、皮肤已原样迁移，旧版 App 不能再挖矿，请更新",
+  "支付密码：转赠、提币、空投包、市场下单都要输 6 位支付密码；私钥只以加密形式保存在本机",
+  "可选两步验证（Google Authenticator）、地址簿与新地址 24 小时冷却、大额转出 1 小时延迟",
+  "资产总览、收款二维码、交易详情、待确认交易、记录导出 CSV、我的出块、通知中心、常见问题与服务状态页",
+  "偷矿与拼手气空投包改为下一块揭晓结果（更公平）"
  ],
  "notes_en": [
-  "Updated for the Stacks data API change: fixes balances showing 0 and false \"not enough HAMR\" errors",
-  "Transaction status, mining records and wallet history now use the new data endpoints; everything else is unchanged"
- ]
+  "Testnet upgrade: the game contracts moved to a new version. Your balances, hammers and skins were carried over; older app versions can no longer mine, so please update",
+  "Payment PIN: gifts, withdrawals, gift drops and market orders now need your 6-digit PIN; your key is stored on this device only in encrypted form",
+  "Optional 2-step verification (Google Authenticator), address book with a 24-hour cooldown for new addresses, and a 1-hour delay for large transfers",
+  "Asset overview, receive QR code, transaction details, pending transactions, CSV export, My blocks, notification center, FAQ and service status",
+  "Raids and random gift drops now reveal their result in the next block (fairer)"
+ ],
+ "sig": "5bd9989282766013a85004d12a7ad2dce78faa42fdd0f1e77e1c0a3cf8d5fa4583d078591037b44eb2ea48fdf15f72b8a16082baf0b53029675be7d6c0063a03"
 }
