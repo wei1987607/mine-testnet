@@ -1,25 +1,23 @@
 {
- "versionCode": 24,
+ "versionCode": 25,
  "minCode": 24,
- "versionName": "0.3.9-testnet",
+ "versionName": "0.3.10-testnet",
  "released": "2026-12-13",
- "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.9-testnet.apk",
- "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.9-testnet.apk",
- "sha256": "2552bd70d050a33a84814a06d1698f1b868e5a15d9993943e12c9b7e97938688",
+ "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.10-testnet.apk",
+ "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.10-testnet.apk",
+ "sha256": "c431ffac5b329b0917ae1f64f289cf382d5005ff844059223532ce6428714513",
  "minAndroid": "8.0",
  "notes_zh": [
-  "测试网升级：游戏合约已换到新版本，钱包余额、锤子、皮肤已原样迁移，旧版 App 不能再挖矿，请更新",
-  "支付密码：转赠、提币、空投包、市场下单都要输 6 位支付密码；私钥只以加密形式保存在本机",
-  "可选两步验证（Google Authenticator）、地址簿与新地址 24 小时冷却、大额转出 1 小时延迟",
-  "资产总览、收款二维码、交易详情、待确认交易、记录导出 CSV、我的出块、通知中心、常见问题与服务状态页",
-  "偷矿与拼手气空投包改为下一块揭晓结果（更公平）"
+  "测试网版本：「我的」页去掉重复入口，列表更清爽",
+  "「节点矿池」拆成「矿池」和「节点」两个入口：矿池组队比出块，节点质押分手续费",
+  "谷歌验证（两步验证，可选）移到「我的 › 安全与备份」最前面，更好找",
+  "修复：挖矿页中央提示框有时一直不消失；现在会按字数自动消失，点一下也能关"
  ],
  "notes_en": [
-  "Testnet upgrade: the game contracts moved to a new version. Your balances, hammers and skins were carried over; older app versions can no longer mine, so please update",
-  "Payment PIN: gifts, withdrawals, gift drops and market orders now need your 6-digit PIN; your key is stored on this device only in encrypted form",
-  "Optional 2-step verification (Google Authenticator), address book with a 24-hour cooldown for new addresses, and a 1-hour delay for large transfers",
-  "Asset overview, receive QR code, transaction details, pending transactions, CSV export, My blocks, notification center, FAQ and service status",
-  "Raids and random gift drops now reveal their result in the next block (fairer)"
+  "Testnet build: duplicate entries removed from the Me tab",
+  "\"Node pool\" is now two entries, Mining pools and Nodes: pools team up to race for blocks; nodes stake for a share of fees",
+  "Google Authenticator (2-step, optional) moved to the top of Me › Security & backup so it's easier to find",
+  "Fixed: the message in the middle of the Mine screen could get stuck; it now closes on its own based on length, or with a tap"
  ],
- "sig": "5bd9989282766013a85004d12a7ad2dce78faa42fdd0f1e77e1c0a3cf8d5fa4583d078591037b44eb2ea48fdf15f72b8a16082baf0b53029675be7d6c0063a03"
+ "sig": "763555a78af44477c64defe2f4bea06b38b212e7368633de489edc0d4bc7a0a9ac897aa35436954f6b24e8a000536fa459ad50c59cf3b4e7f93c3293bad2ab0b"
 }
