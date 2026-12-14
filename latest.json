@@ -1,27 +1,23 @@
 {
- "versionCode": 26,
+ "versionCode": 27,
  "minCode": 24,
- "versionName": "0.3.11-testnet",
- "released": "2026-12-13",
- "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.11-testnet.apk",
- "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.11-testnet.apk",
- "sha256": "ef747196a3f8db9d63fea7a03b331a78871a0f91675258a50a765c3abe7e4cbc",
+ "versionName": "0.3.12-testnet",
+ "released": "2026-12-14",
+ "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.12-testnet.apk",
+ "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.12-testnet.apk",
+ "sha256": "2266e19c12c0566589c90e7a6737f9a0e7b7705a4228e9fb72c5f8406dfdfec7",
  "minAndroid": "8.0",
  "notes_zh": [
-  "测试网版本：抢矿车（偷矿）窗口延长到约 30 个区块，倒计时按链上实际出块时间显示，不再按固定秒数估算",
-  "二手锤子显示耐久度；购买前会重新核对链上耐久和价格，有变化先提醒你",
-  "挖矿页新增「全网算力」和「下次调难度」预测（估算）",
-  "「我的 › 官方社区」新增官方 X（@HAMR_Network）和 Telegram 频道入口，点一下直接打开",
-  "提币页规则说明更清楚（新地址冷却、大额排队 1 小时、不支持 Memo）；收款记录里对方付的网络费不再显示成你的手续费",
-  "谷歌验证（两步验证，可选）在「我的 › 安全与备份」里开启"
+  "新玩家注册后自动领取免费木锤更可靠：第一次没领到会自动重试",
+  "首次进入时的提示（支付密码、新手引导、公告、下载 App）改为一个一个出现，不再叠在一起",
+  "登录页：第一次打开默认显示注册；没有邀请码时自动填好创世码 GENESIS，可改成朋友的码",
+  "今天偷矿次数用完后「偷矿」按钮置灰；英文界面补全报错翻译，修复提示文字被截断"
  ],
  "notes_en": [
-  "Testnet build: the cart raid window is now about 30 blocks, and the countdown follows the actual on-chain block time instead of a fixed estimate",
-  "Second-hand hammers now show durability; before you buy, the app re-checks durability and price on-chain and warns you if anything changed",
-  "The Mine tab now shows network hash rate and the next difficulty change (estimates)",
-  "New in Me › Official community: our official X (@HAMR_Network) and Telegram channel, one tap to open",
-  "Clearer withdrawal rules (new-address cooldown, 1-hour queue for large amounts, no Memo); incoming payments no longer show the sender's fee as yours",
-  "Google Authenticator (2-step, optional) is turned on in Me › Security & backup"
+  "New players now get their free Wooden Hammer more reliably: if the first claim doesn't go through, the app retries automatically",
+  "First-time prompts (payment PIN, guide, notice, app download) now appear one at a time instead of stacking",
+  "Sign-in page: first-time visitors see Sign up by default, with the genesis code GENESIS filled in if you have no invite code (editable)",
+  "Raid buttons grey out once you've used today's raids; more error messages translated in English and cut-off text fixed"
  ],
- "sig": "092f68fe75c0a2a3b500d2fc06a6c6240049f684e7f28f2183a1498f49a0a171bbbd58e472dcb46ddb867976547207cfe6d78ce5bbbdd7bccb4536f0c9584f0d"
+ "sig": "681bf590c0b888450829a5152ec46c63ab24d6897c208309199d9e1dc987fab6a40faffe95cb090024dad0911093df2e2b7f069804209b10984bc192fc658a0d"
 }
