@@ -1,23 +1,23 @@
 {
- "versionCode": 30,
+ "versionCode": 31,
  "minCode": 24,
- "versionName": "0.3.15-testnet",
+ "versionName": "0.3.16-testnet",
  "released": "2026-12-15",
- "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.15-testnet.apk",
- "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.15-testnet.apk",
- "sha256": "7c1ac2b67383029a276797315a1e70e9373742ab4a1df5726c3fae90cf163a5b",
+ "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.16-testnet.apk",
+ "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.16-testnet.apk",
+ "sha256": "fd099db7dd49e5af1782ee795b25b8f46e6178a6b15bdbb30475b79f35e34567",
  "minAndroid": "8.0",
  "notes_zh": [
-  "聊天繁忙暂时只读时，提示统一按 UTC 时间：UTC 00:00 自动恢复；挖矿、注册、登录不受影响",
-  "更新更稳：App 内更新显示下载进度，网络慢不再一直卡住，还可一键「用浏览器下载」",
-  "新玩家注册后第一次就能领到免费木锤；包含 v0.3.13、v0.3.14 的全部修复（聊天更省流量、更省电）",
-  "如旧版点「更新」后一直停在「下载并校验中」：关掉弹窗，用手机浏览器打开 hamr.pages.dev/app/ThunderHammer-v0.3.15-testnet.apk 下载后直接覆盖安装，不要先卸载，账号和数据都在"
+  "挖矿首页新增「累计销毁」：实时读取链上 HAMR 累计销毁量，点一下打开官网销毁记录，每一笔都能核对",
+  "「我的 › 销毁说明」同步显示链上累计销毁，另列含旧版快照的累计数，并加了销毁记录入口",
+  "包含 v0.3.13–v0.3.15 的全部修复：App 内更新显示进度、新玩家首次就能领到木锤、聊天只读提示按 UTC",
+  "如旧版点「更新」后一直停在「下载并校验中」：关掉弹窗，用手机浏览器打开 hamr.pages.dev/app/ThunderHammer-v0.3.16-testnet.apk 下载后直接覆盖安装，不要先卸载，账号和数据都在"
  ],
  "notes_en": [
-  "When chat is busy and read-only for a while, the notice now uses UTC: it reopens at 00:00 UTC. Mining, sign-up and login still work",
-  "Smoother updates: in-app updates show download progress, no longer hang on slow networks, and offer \"Download in browser\"",
-  "New players get the free Wooden Hammer on the first try. Includes all v0.3.13 and v0.3.14 fixes (chat uses less data and battery)",
-  "Update stuck? Open hamr.pages.dev/app/ThunderHammer-v0.3.15-testnet.apk in a browser and install over the app (don't uninstall first). Data is kept"
+  "New on the Mine tab: Total burned, read live from the chain. Tap it to open the burn record on the official site and check every burn",
+  "Me › Burn mechanics now shows the same on-chain total, the total including earlier versions, and a link to the burn record",
+  "Includes all v0.3.13–v0.3.15 fixes: in-app update progress, the free Wooden Hammer on the first try, and UTC times in chat notices",
+  "Update stuck? Open hamr.pages.dev/app/ThunderHammer-v0.3.16-testnet.apk in a browser and install over the app (don't uninstall first). Data is kept"
  ],
- "sig": "b38783f3372cd3470a9a6ecf153a4acc49dbe6aaabda61b0088ec5eda0dd98a8bc3c28feb1768b2b10e923400cc031670b6adb6d68d371144ce49f5cdcf26e0b"
+ "sig": "9f87a00df98f4aff52bc7b5cd98d509da85492054809e3bf4298cb4b4168b8d5ed5395ceed6b2901b0ddae889624a594503dc2a5d68e1f23c1bfc265c1a73600"
 }
