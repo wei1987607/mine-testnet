@@ -1,23 +1,23 @@
 {
- "versionCode": 29,
+ "versionCode": 30,
  "minCode": 24,
- "versionName": "0.3.14-testnet",
+ "versionName": "0.3.15-testnet",
  "released": "2026-12-15",
- "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.14-testnet.apk",
- "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.14-testnet.apk",
- "sha256": "2516c9837bf32519b77f5d0741bd95a068fd786a630531d310e2ba1d79321dc9",
+ "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.15-testnet.apk",
+ "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.15-testnet.apk",
+ "sha256": "7c1ac2b67383029a276797315a1e70e9373742ab4a1df5726c3fae90cf163a5b",
  "minAndroid": "8.0",
  "notes_zh": [
-  "聊天人太多、暂时只读时，会直接说明并告诉你什么时候恢复，不再显示「聊天服务连接失败」；挖矿、注册、登录不受影响",
-  "聊天更省流量、更省电：聊天页每 8–20 秒刷新一次，未读提醒每 3 分钟检查一次；服务器繁忙时自动放慢",
-  "包含 v0.3.13 的全部修复：新玩家注册后自动领到免费木锤；App 内更新显示进度，可一键「用浏览器下载」",
-  "如点「更新」后一直停在「下载并校验中」：请关掉弹窗，用手机浏览器打开 hamr.pages.dev/app/ThunderHammer-v0.3.14-testnet.apk 下载后直接安装，覆盖安装，账号和数据都在"
+  "聊天繁忙暂时只读时，提示统一按 UTC 时间：UTC 00:00 自动恢复；挖矿、注册、登录不受影响",
+  "更新更稳：App 内更新显示下载进度，网络慢不再一直卡住，还可一键「用浏览器下载」",
+  "新玩家注册后第一次就能领到免费木锤；包含 v0.3.13、v0.3.14 的全部修复（聊天更省流量、更省电）",
+  "如旧版点「更新」后一直停在「下载并校验中」：关掉弹窗，用手机浏览器打开 hamr.pages.dev/app/ThunderHammer-v0.3.15-testnet.apk 下载后直接覆盖安装，不要先卸载，账号和数据都在"
  ],
  "notes_en": [
-  "When chat is busy and read-only for a while, the app says so and when it reopens, instead of a connection error. Mining, sign-up and login still work",
-  "Chat uses less data and battery: the Chat tab refreshes every 8–20 s, unread checks run every 3 min, and both slow down when the server is busy",
-  "Includes all v0.3.13 fixes: new players get the free Wooden Hammer automatically, and in-app updates show progress with a \"Download in browser\" option",
-  "Stuck on \"Downloading & verifying\"? Open hamr.pages.dev/app/ThunderHammer-v0.3.14-testnet.apk in a browser and install it over the app. Data is kept"
+  "When chat is busy and read-only for a while, the notice now uses UTC: it reopens at 00:00 UTC. Mining, sign-up and login still work",
+  "Smoother updates: in-app updates show download progress, no longer hang on slow networks, and offer \"Download in browser\"",
+  "New players get the free Wooden Hammer on the first try. Includes all v0.3.13 and v0.3.14 fixes (chat uses less data and battery)",
+  "Update stuck? Open hamr.pages.dev/app/ThunderHammer-v0.3.15-testnet.apk in a browser and install over the app (don't uninstall first). Data is kept"
  ],
- "sig": "f91b722699a4b47c307fe0c11089849407b14669d5ab90b0be2dd18b0af45c89ae5997cbe737dd6a22fe452fdfde92b8ca6aa2435ac2fa5f2813c014f0a1070b"
+ "sig": "b38783f3372cd3470a9a6ecf153a4acc49dbe6aaabda61b0088ec5eda0dd98a8bc3c28feb1768b2b10e923400cc031670b6adb6d68d371144ce49f5cdcf26e0b"
 }
