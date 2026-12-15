@@ -1,23 +1,23 @@
 {
- "versionCode": 31,
+ "versionCode": 32,
  "minCode": 24,
- "versionName": "0.3.16-testnet",
+ "versionName": "0.3.17-testnet",
  "released": "2026-12-15",
- "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.16-testnet.apk",
- "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.16-testnet.apk",
- "sha256": "fd099db7dd49e5af1782ee795b25b8f46e6178a6b15bdbb30475b79f35e34567",
+ "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.17-testnet.apk",
+ "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.17-testnet.apk",
+ "sha256": "5f5725f6916b3b7c6d04c44ae88ab82816f31b1cf965f291a1099788dad52bd7",
  "minAndroid": "8.0",
  "notes_zh": [
-  "挖矿首页新增「累计销毁」：实时读取链上 HAMR 累计销毁量，点一下打开官网销毁记录，每一笔都能核对",
-  "「我的 › 销毁说明」同步显示链上累计销毁，另列含旧版快照的累计数，并加了销毁记录入口",
-  "包含 v0.3.13–v0.3.15 的全部修复：App 内更新显示进度、新玩家首次就能领到木锤、聊天只读提示按 UTC",
-  "如旧版点「更新」后一直停在「下载并校验中」：关掉弹窗，用手机浏览器打开 hamr.pages.dev/app/ThunderHammer-v0.3.16-testnet.apk 下载后直接覆盖安装，不要先卸载，账号和数据都在"
+  "提币更安全：收款地址边输边检查，校验不过、填成主网地址、合约地址或你自己的地址时会用红字说明原因，提币按钮不能点",
+  "填成比特币地址（bc1 / 1 / 3 开头）或以太坊地址（0x 开头）会直接提示「收不到，转过去会丢」；推荐用 Xverse 或 Leather 收款",
+  "粘贴地址时自动去掉多余的空格和换行；转赠 HAMR 也用同一套检查",
+  "如旧版点「更新」后一直停在「下载并校验中」：关掉弹窗，用手机浏览器打开 hamr.pages.dev/app/ThunderHammer-v0.3.17-testnet.apk 下载后直接覆盖安装，不要先卸载，账号和数据都在"
  ],
  "notes_en": [
-  "New on the Mine tab: Total burned, read live from the chain. Tap it to open the burn record on the official site and check every burn",
-  "Me › Burn mechanics now shows the same on-chain total, the total including earlier versions, and a link to the burn record",
-  "Includes all v0.3.13–v0.3.15 fixes: in-app update progress, the free Wooden Hammer on the first try, and UTC times in chat notices",
-  "Update stuck? Open hamr.pages.dev/app/ThunderHammer-v0.3.16-testnet.apk in a browser and install over the app (don't uninstall first). Data is kept"
+  "Safer withdrawals: the address is checked as you type. A bad checksum, mainnet, contract or your own address shows why in red and Withdraw stays off",
+  "Bitcoin (bc1 / 1 / 3) and Ethereum (0x) addresses get a clear warning: they can't receive and coins would be lost. Use Xverse or Leather",
+  "Pasted addresses are cleaned of extra spaces and line breaks; HAMR gifts use the same checks",
+  "Update stuck? Open hamr.pages.dev/app/ThunderHammer-v0.3.17-testnet.apk in a browser and install over the app (don't uninstall first). Data is kept"
  ],
- "sig": "9f87a00df98f4aff52bc7b5cd98d509da85492054809e3bf4298cb4b4168b8d5ed5395ceed6b2901b0ddae889624a594503dc2a5d68e1f23c1bfc265c1a73600"
+ "sig": "3743fa99671304ff81dfd53610c2221922c17be91a077694ec24211623566d814aa90ebff9b85abdc5a0cec86dac48aaca4a27a5dd712970468c7759f6eb4601"
 }
