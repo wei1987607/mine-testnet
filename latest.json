@@ -1,23 +1,23 @@
 {
- "versionCode": 33,
+ "versionCode": 34,
  "minCode": 24,
- "versionName": "0.3.18-testnet",
+ "versionName": "0.3.19-testnet",
  "released": "2026-12-15",
- "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.18-testnet.apk",
- "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.18-testnet.apk",
- "sha256": "2384de1df3c2c7aa9c6d05165fe31b380be583493ddf5964a556ab14967ec383",
+ "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.19-testnet.apk",
+ "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.19-testnet.apk",
+ "sha256": "04c78db0a6f2435feea34e4a88fe50d3702e412bf1c18fbc24a2df1e3283da04",
  "minAndroid": "8.0",
  "notes_zh": [
-  "创世锤、道具、赛季通行证、多币种提币全部换到最新合约；以前领的创世锤、买的封面 / 改名卡 / 彩色气泡、本月通行证都照样算，不用再买",
-  "创世锤名额继续按每位矿工第 1 块的先后排，新加入的矿工也能排上、免费领取",
-  "收款地址有问题时，服务器会拒绝代付并直接告诉你原因（合约地址、主网地址、自己的地址等），不会再改成自己付网络费",
-  "如旧版点「更新」后一直停在「下载并校验中」：关掉弹窗，用手机浏览器打开 hamr.pages.dev/app/ThunderHammer-v0.3.18-testnet.apk 下载后直接覆盖安装，不要先卸载，账号和数据都在"
+  "市场只保留玩家之间的挂单交易：现货订单簿、锤子市场、矿石市场",
+  "挖矿首页新增主网倒计时（按 UTC 显示，并附美东时间）",
+  "「节点」页新增「节点说明 / 玩法」：规则和举例一看就懂；领取、提币的费用写清楚",
+  "如旧版点「更新」后一直停在「下载并校验中」：关掉弹窗，用手机浏览器打开 hamr.pages.dev/app/ThunderHammer-v0.3.19-testnet.apk 下载后直接覆盖安装，不要先卸载，账号和数据都在"
  ],
  "notes_en": [
-  "Genesis hammer, chat items, season pass and multi-coin withdrawals now use the latest contracts. Everything you claimed or bought before still counts",
-  "Genesis hammer slots keep ranking every miner by their first block, so new miners can still get one for free",
-  "If a recipient address is wrong (contract, mainnet or your own), the server refuses to cover the fee and tells you why, instead of charging you",
-  "Update stuck? Open hamr.pages.dev/app/ThunderHammer-v0.3.18-testnet.apk in a browser and install over the app (don't uninstall first). Data is kept"
+  "The market is now player-to-player orders only: spot order book, hammer market and ore market",
+  "New mainnet countdown on the Mine page (shown in UTC, with US Eastern time)",
+  "New \"How nodes work\" guide on the Nodes page, with a worked example; claim and withdrawal fees are spelled out",
+  "Update stuck? Open hamr.pages.dev/app/ThunderHammer-v0.3.19-testnet.apk in a browser and install over the app (don't uninstall first). Data is kept"
  ],
- "sig": "0a1293d6615efdc514fe06d5f9dfa38c5be5fa36720a45511473f7b8a300f89180b914650eaf7cc515d5dde65cfb2015a134089ec26e64dfff52f6f4341d1d0d"
+ "sig": "85fe4f407fd665a9848a90c6fb199ff2d32f14b4010af640097eb649863132fa923c93395d57a9df77c213c366cf8b92c719f081cf20fa21ccab563dae5a0b06"
 }
