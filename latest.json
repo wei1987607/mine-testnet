@@ -1,23 +1,23 @@
 {
- "versionCode": 32,
+ "versionCode": 33,
  "minCode": 24,
- "versionName": "0.3.17-testnet",
+ "versionName": "0.3.18-testnet",
  "released": "2026-12-15",
- "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.17-testnet.apk",
- "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.17-testnet.apk",
- "sha256": "5f5725f6916b3b7c6d04c44ae88ab82816f31b1cf965f291a1099788dad52bd7",
+ "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.18-testnet.apk",
+ "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.18-testnet.apk",
+ "sha256": "2384de1df3c2c7aa9c6d05165fe31b380be583493ddf5964a556ab14967ec383",
  "minAndroid": "8.0",
  "notes_zh": [
-  "提币更安全：收款地址边输边检查，校验不过、填成主网地址、合约地址或你自己的地址时会用红字说明原因，提币按钮不能点",
-  "填成比特币地址（bc1 / 1 / 3 开头）或以太坊地址（0x 开头）会直接提示「收不到，转过去会丢」；推荐用 Xverse 或 Leather 收款",
-  "粘贴地址时自动去掉多余的空格和换行；转赠 HAMR 也用同一套检查",
-  "如旧版点「更新」后一直停在「下载并校验中」：关掉弹窗，用手机浏览器打开 hamr.pages.dev/app/ThunderHammer-v0.3.17-testnet.apk 下载后直接覆盖安装，不要先卸载，账号和数据都在"
+  "创世锤、道具、赛季通行证、多币种提币全部换到最新合约；以前领的创世锤、买的封面 / 改名卡 / 彩色气泡、本月通行证都照样算，不用再买",
+  "创世锤名额继续按每位矿工第 1 块的先后排，新加入的矿工也能排上、免费领取",
+  "收款地址有问题时，服务器会拒绝代付并直接告诉你原因（合约地址、主网地址、自己的地址等），不会再改成自己付网络费",
+  "如旧版点「更新」后一直停在「下载并校验中」：关掉弹窗，用手机浏览器打开 hamr.pages.dev/app/ThunderHammer-v0.3.18-testnet.apk 下载后直接覆盖安装，不要先卸载，账号和数据都在"
  ],
  "notes_en": [
-  "Safer withdrawals: the address is checked as you type. A bad checksum, mainnet, contract or your own address shows why in red and Withdraw stays off",
-  "Bitcoin (bc1 / 1 / 3) and Ethereum (0x) addresses get a clear warning: they can't receive and coins would be lost. Use Xverse or Leather",
-  "Pasted addresses are cleaned of extra spaces and line breaks; HAMR gifts use the same checks",
-  "Update stuck? Open hamr.pages.dev/app/ThunderHammer-v0.3.17-testnet.apk in a browser and install over the app (don't uninstall first). Data is kept"
+  "Genesis hammer, chat items, season pass and multi-coin withdrawals now use the latest contracts. Everything you claimed or bought before still counts",
+  "Genesis hammer slots keep ranking every miner by their first block, so new miners can still get one for free",
+  "If a recipient address is wrong (contract, mainnet or your own), the server refuses to cover the fee and tells you why, instead of charging you",
+  "Update stuck? Open hamr.pages.dev/app/ThunderHammer-v0.3.18-testnet.apk in a browser and install over the app (don't uninstall first). Data is kept"
  ],
- "sig": "3743fa99671304ff81dfd53610c2221922c17be91a077694ec24211623566d814aa90ebff9b85abdc5a0cec86dac48aaca4a27a5dd712970468c7759f6eb4601"
+ "sig": "0a1293d6615efdc514fe06d5f9dfa38c5be5fa36720a45511473f7b8a300f89180b914650eaf7cc515d5dde65cfb2015a134089ec26e64dfff52f6f4341d1d0d"
 }
