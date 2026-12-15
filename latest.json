@@ -1,25 +1,23 @@
 {
- "versionCode": 28,
+ "versionCode": 29,
  "minCode": 24,
- "versionName": "0.3.13-testnet",
+ "versionName": "0.3.14-testnet",
  "released": "2026-12-15",
- "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.13-testnet.apk",
- "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.13-testnet.apk",
- "sha256": "c193b14ba68ed35657d6dfe5df7ebe495243507ff90ec0a3847da9037089486a",
+ "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.14-testnet.apk",
+ "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.14-testnet.apk",
+ "sha256": "2516c9837bf32519b77f5d0741bd95a068fd786a630531d310e2ba1d79321dc9",
  "minAndroid": "8.0",
  "notes_zh": [
-  "新玩家注册后不再看到领锤失败：注册确认后自动送一把免费木锤，期间挖矿页显示「正在为你准备锤子…」",
-  "App 内更新显示下载进度（百分比和 MB），网速慢或断网会明确提示，不再一直停在「下载并校验中」",
-  "更新下载失败或等太久时可一键「用浏览器下载」；需要「允许安装未知应用」时会直接打开对应设置",
-  "已下载并校验过的安装包再次更新时直接使用，不用重新下载",
-  "如点「更新」后一直停在「下载并校验中」：请关掉弹窗，用手机浏览器打开 hamr.pages.dev/app/ThunderHammer-v0.3.13-testnet.apk 下载后直接安装，覆盖安装，账号和数据都在"
+  "聊天人太多、暂时只读时，会直接说明并告诉你什么时候恢复，不再显示「聊天服务连接失败」；挖矿、注册、登录不受影响",
+  "聊天更省流量、更省电：聊天页每 8–20 秒刷新一次，未读提醒每 3 分钟检查一次；服务器繁忙时自动放慢",
+  "包含 v0.3.13 的全部修复：新玩家注册后自动领到免费木锤；App 内更新显示进度，可一键「用浏览器下载」",
+  "如点「更新」后一直停在「下载并校验中」：请关掉弹窗，用手机浏览器打开 hamr.pages.dev/app/ThunderHammer-v0.3.14-testnet.apk 下载后直接安装，覆盖安装，账号和数据都在"
  ],
  "notes_en": [
-  "New players no longer see a failed hammer claim: the free Wooden Hammer arrives once sign-up confirms, shown as \"Getting your hammer ready…\"",
-  "In-app updates show download progress (% and MB) and say clearly when the network is slow or drops, instead of hanging on \"Downloading & verifying\"",
-  "If an update fails or takes too long, tap \"Download in browser\"; if Android needs \"install unknown apps\", the settings page opens for you",
-  "An update you've already downloaded and verified is reused instead of downloading again",
-  "Stuck on \"Downloading & verifying\"? Open hamr.pages.dev/app/ThunderHammer-v0.3.13-testnet.apk in a browser and install it over the app. Data is kept"
+  "When chat is busy and read-only for a while, the app says so and when it reopens, instead of a connection error. Mining, sign-up and login still work",
+  "Chat uses less data and battery: the Chat tab refreshes every 8–20 s, unread checks run every 3 min, and both slow down when the server is busy",
+  "Includes all v0.3.13 fixes: new players get the free Wooden Hammer automatically, and in-app updates show progress with a \"Download in browser\" option",
+  "Stuck on \"Downloading & verifying\"? Open hamr.pages.dev/app/ThunderHammer-v0.3.14-testnet.apk in a browser and install it over the app. Data is kept"
  ],
- "sig": "6a7d10fa35525dd0200c7b9423bccb38218f2ad31fef315429a926a0057e63722ca27fbec359113fe8693aa752968ac6cc8b02e855896ccece36fdc158d5d209"
+ "sig": "f91b722699a4b47c307fe0c11089849407b14669d5ab90b0be2dd18b0af45c89ae5997cbe737dd6a22fe452fdfde92b8ca6aa2435ac2fa5f2813c014f0a1070b"
 }
