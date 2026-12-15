@@ -1,23 +1,25 @@
 {
- "versionCode": 27,
+ "versionCode": 28,
  "minCode": 24,
- "versionName": "0.3.12-testnet",
- "released": "2026-12-14",
- "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.12-testnet.apk",
- "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.12-testnet.apk",
- "sha256": "2266e19c12c0566589c90e7a6737f9a0e7b7705a4228e9fb72c5f8406dfdfec7",
+ "versionName": "0.3.13-testnet",
+ "released": "2026-12-15",
+ "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.13-testnet.apk",
+ "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.13-testnet.apk",
+ "sha256": "c193b14ba68ed35657d6dfe5df7ebe495243507ff90ec0a3847da9037089486a",
  "minAndroid": "8.0",
  "notes_zh": [
-  "新玩家注册后自动领取免费木锤更可靠：第一次没领到会自动重试",
-  "首次进入时的提示（支付密码、新手引导、公告、下载 App）改为一个一个出现，不再叠在一起",
-  "登录页：第一次打开默认显示注册；没有邀请码时自动填好创世码 GENESIS，可改成朋友的码",
-  "今天偷矿次数用完后「偷矿」按钮置灰；英文界面补全报错翻译，修复提示文字被截断"
+  "新玩家注册后不再看到领锤失败：注册确认后自动送一把免费木锤，期间挖矿页显示「正在为你准备锤子…」",
+  "App 内更新显示下载进度（百分比和 MB），网速慢或断网会明确提示，不再一直停在「下载并校验中」",
+  "更新下载失败或等太久时可一键「用浏览器下载」；需要「允许安装未知应用」时会直接打开对应设置",
+  "已下载并校验过的安装包再次更新时直接使用，不用重新下载",
+  "如点「更新」后一直停在「下载并校验中」：请关掉弹窗，用手机浏览器打开 hamr.pages.dev/app/ThunderHammer-v0.3.13-testnet.apk 下载后直接安装，覆盖安装，账号和数据都在"
  ],
  "notes_en": [
-  "New players now get their free Wooden Hammer more reliably: if the first claim doesn't go through, the app retries automatically",
-  "First-time prompts (payment PIN, guide, notice, app download) now appear one at a time instead of stacking",
-  "Sign-in page: first-time visitors see Sign up by default, with the genesis code GENESIS filled in if you have no invite code (editable)",
-  "Raid buttons grey out once you've used today's raids; more error messages translated in English and cut-off text fixed"
+  "New players no longer see a failed hammer claim: the free Wooden Hammer arrives once sign-up confirms, shown as \"Getting your hammer ready…\"",
+  "In-app updates show download progress (% and MB) and say clearly when the network is slow or drops, instead of hanging on \"Downloading & verifying\"",
+  "If an update fails or takes too long, tap \"Download in browser\"; if Android needs \"install unknown apps\", the settings page opens for you",
+  "An update you've already downloaded and verified is reused instead of downloading again",
+  "Stuck on \"Downloading & verifying\"? Open hamr.pages.dev/app/ThunderHammer-v0.3.13-testnet.apk in a browser and install it over the app. Data is kept"
  ],
- "sig": "681bf590c0b888450829a5152ec46c63ab24d6897c208309199d9e1dc987fab6a40faffe95cb090024dad0911093df2e2b7f069804209b10984bc192fc658a0d"
+ "sig": "6a7d10fa35525dd0200c7b9423bccb38218f2ad31fef315429a926a0057e63722ca27fbec359113fe8693aa752968ac6cc8b02e855896ccece36fdc158d5d209"
 }
