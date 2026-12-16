@@ -1,23 +1,21 @@
 {
- "versionCode": 34,
+ "versionCode": 35,
  "minCode": 24,
- "versionName": "0.3.19-testnet",
- "released": "2026-12-15",
- "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.19-testnet.apk",
- "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.19-testnet.apk",
- "sha256": "04c78db0a6f2435feea34e4a88fe50d3702e412bf1c18fbc24a2df1e3283da04",
+ "versionName": "0.3.20-testnet",
+ "released": "2026-12-16",
+ "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.20-testnet.apk",
+ "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.20-testnet.apk",
+ "sha256": "52388ed579b9601297a08c2dc2e2c348d4793c69d2d864f157256c09f572628e",
  "minAndroid": "8.0",
  "notes_zh": [
-  "市场只保留玩家之间的挂单交易：现货订单簿、锤子市场、矿石市场",
-  "挖矿首页新增主网倒计时（按 UTC 显示，并附美东时间）",
-  "「节点」页新增「节点说明 / 玩法」：规则和举例一看就懂；领取、提币的费用写清楚",
-  "如旧版点「更新」后一直停在「下载并校验中」：关掉弹窗，用手机浏览器打开 hamr.pages.dev/app/ThunderHammer-v0.3.19-testnet.apk 下载后直接覆盖安装，不要先卸载，账号和数据都在"
+  "挖矿首页换上「招募 100 名创世矿工」活动横幅：出块就能免费领「创世矿工」称号和「创世锤」限定皮肤，剩余名额实时显示",
+  "邀请文案和邀请分享图同步改为 100 名创世矿工活动",
+  "如旧版点「更新」后一直停在「下载并校验中」：关掉弹窗，用手机浏览器打开 hamr.pages.dev/app/ThunderHammer-v0.3.20-testnet.apk 下载后直接覆盖安装，不要先卸载，账号和数据都在"
  ],
  "notes_en": [
-  "The market is now player-to-player orders only: spot order book, hammer market and ore market",
-  "New mainnet countdown on the Mine page (shown in UTC, with US Eastern time)",
-  "New \"How nodes work\" guide on the Nodes page, with a worked example; claim and withdrawal fees are spelled out",
-  "Update stuck? Open hamr.pages.dev/app/ThunderHammer-v0.3.19-testnet.apk in a browser and install over the app (don't uninstall first). Data is kept"
+  "New \"Wanted: 100 Genesis Miners\" banner on the Mine page: land a block, claim the Genesis Hammerer title + Genesis Hammer skin free; live slots left",
+  "Invite message and share card now feature the 100 Genesis Miners campaign",
+  "Update stuck? Open hamr.pages.dev/app/ThunderHammer-v0.3.20-testnet.apk in a browser and install over the app (don't uninstall first). Data is kept"
  ],
- "sig": "85fe4f407fd665a9848a90c6fb199ff2d32f14b4010af640097eb649863132fa923c93395d57a9df77c213c366cf8b92c719f081cf20fa21ccab563dae5a0b06"
+ "sig": "9f4d526388ff82f5b4f34a264a2974c0f166bad8421df4c6344c0f75d1ab795f01152e17a41633c4f2e47b0e6b84043c738a3944c599d7e354e27b7df3ee460a"
 }
