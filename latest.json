@@ -1,21 +1,21 @@
 {
- "versionCode": 35,
+ "versionCode": 37,
  "minCode": 24,
- "versionName": "0.3.20-testnet",
+ "versionName": "0.3.21-testnet",
  "released": "2026-12-16",
- "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.20-testnet.apk",
- "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.20-testnet.apk",
- "sha256": "52388ed579b9601297a08c2dc2e2c348d4793c69d2d864f157256c09f572628e",
+ "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.21-testnet.apk",
+ "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.21-testnet.apk",
+ "sha256": "a5aa70a6fd8f38187b5f67336db19923c120d0d024b47655bdf81c0c02e7a9c5",
  "minAndroid": "8.0",
  "notes_zh": [
-  "挖矿首页换上「招募 100 名创世矿工」活动横幅：出块就能免费领「创世矿工」称号和「创世锤」限定皮肤，剩余名额实时显示",
-  "邀请文案和邀请分享图同步改为 100 名创世矿工活动",
-  "如旧版点「更新」后一直停在「下载并校验中」：关掉弹窗，用手机浏览器打开 hamr.pages.dev/app/ThunderHammer-v0.3.20-testnet.apk 下载后直接覆盖安装，不要先卸载，账号和数据都在"
+  "创世矿工招募改为分批：每批 100 名，一批满了自动开下一批，挖矿首页显示「第 N 批」和本批剩余名额",
+  "修复已领取创世锤的玩家打开挖矿页时，创世卡片先闪一下再消失的问题",
+  "如旧版点「更新」后一直停在「下载并校验中」：关掉弹窗，用手机浏览器打开 hamr.pages.dev/app/ThunderHammer-v0.3.21-testnet.apk 下载后直接覆盖安装，不要先卸载，账号和数据都在"
  ],
  "notes_en": [
-  "New \"Wanted: 100 Genesis Miners\" banner on the Mine page: land a block, claim the Genesis Hammerer title + Genesis Hammer skin free; live slots left",
-  "Invite message and share card now feature the 100 Genesis Miners campaign",
-  "Update stuck? Open hamr.pages.dev/app/ThunderHammer-v0.3.20-testnet.apk in a browser and install over the app (don't uninstall first). Data is kept"
+  "Genesis Miners recruiting now runs in batches of 100: when one batch fills, the next opens. The Mine page shows the batch number and slots left",
+  "Fixed the Genesis card flashing for a moment on the Mine page for players who already claimed",
+  "Update stuck? Open hamr.pages.dev/app/ThunderHammer-v0.3.21-testnet.apk in a browser and install over the app (don't uninstall first). Data is kept"
  ],
- "sig": "9f4d526388ff82f5b4f34a264a2974c0f166bad8421df4c6344c0f75d1ab795f01152e17a41633c4f2e47b0e6b84043c738a3944c599d7e354e27b7df3ee460a"
+ "sig": "4d175ad0489140d73f36d5b5bab1eef1d047f759c4e97384768398390553d1e6683c13222e0a52c241a2440c93b3c7f6c3c33b2cee660bcc221878ef72221102"
 }
