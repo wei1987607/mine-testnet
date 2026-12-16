@@ -1,19 +1,23 @@
 {
- "versionCode": 40,
+ "versionCode": 41,
  "minCode": 24,
- "versionName": "0.3.23-testnet",
- "released": "2026-12-16",
- "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.23-testnet.apk",
- "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.23-testnet.apk",
- "sha256": "1c69dfa23b56220eae87a74285fb56cef2a659460fab5bf1f32a5657eb591b95",
+ "versionName": "0.3.24-testnet",
+ "released": "2026-12-17",
+ "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.24-testnet.apk",
+ "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.24-testnet.apk",
+ "sha256": "a45b9fde8a85e906cd9499aa475c4e302a28ac2884c03e70510cdeb7e74906ef",
  "minAndroid": "8.0",
  "notes_zh": [
-  "中文界面的参考估值单位由「U」改为「USDT」，显示为「≈ x USDT」，与英文界面一致：价格、盘口、下单金额与确认框、我的资产和 HAMR 余额都已更新",
-  "如旧版点「更新」后一直停在「下载并校验中」：关掉弹窗，用手机浏览器打开 hamr.pages.dev/app/ThunderHammer-v0.3.23-testnet.apk 下载后直接覆盖安装，不要先卸载，账号和数据都在"
+  "修复：邀请人数多、地址里交易很多的玩家，换手机或清缓存后「我的挖矿」可能读不到自己的新矿车、领取按钮消失。现在只按自己发出的挖矿交易查找矿车，并有链上直读兜底，不会漏",
+  "「我的挖矿」的领取按钮一直显示：没有可领时显示灰色「领取到钱包（暂无可领）」，锁定中显示灰色「锁定中，约 N 块后可领」，解锁后变成金色「领取 X HAMR 到钱包」",
+  "每日打卡连续天数、离线期间的转账到账 / 挂单成交提醒、钱包交易记录，也不再被大量下级挖矿记录挤掉",
+  "如旧版点「更新」后一直停在「下载并校验中」：关掉弹窗，用手机浏览器打开 hamr.pages.dev/app/ThunderHammer-v0.3.24-testnet.apk 下载后直接覆盖安装，不要先卸载，账号和数据都在"
  ],
  "notes_en": [
-  "Reference values in the Chinese interface now use the unit \"USDT\" instead of \"U\" (shown as \"≈ x USDT\"), matching English: prices, the order book, order totals and confirmations, My Assets and the HAMR balance",
-  "Update stuck? Open hamr.pages.dev/app/ThunderHammer-v0.3.23-testnet.apk in a browser and install over the app (don't uninstall first). Data is kept"
+  "Fix: players with many invitees (lots of transactions on their address) could lose their newest cart and the Claim button after switching phones or clearing data. Carts are now found from your own mining transactions only, with a direct on-chain read as backup",
+  "The Claim button in My mining is always shown: grey \"Claim to wallet (nothing yet)\" when there is nothing to claim, grey \"Locked, claimable in ~N blocks\" while locked, and gold \"Claim X HAMR to wallet\" once unlocked",
+  "Check-in streaks, offline transfer / order-fill alerts and wallet history are no longer crowded out by invitees' mining records",
+  "Update stuck? Open hamr.pages.dev/app/ThunderHammer-v0.3.24-testnet.apk in a browser and install over the app (don't uninstall first). Data is kept"
  ],
- "sig": "0a9b1a1ab63f0f1308b42b7e6646e67a8e68e3e12a6f9b42a6ac8ca37613cbb161d19b52cd4a814d5752a753daa08839ef59b11247b9b74edc79c5d5712c920f"
+ "sig": "81df1cb081763dee67d499ed7e80842d9cc87d969757fd8fb1777500cf4482f468fdb08b3adff2386ec39a56d5a0ce9edebc2116eb14de3bb6fcea25b7c0b00f"
 }
