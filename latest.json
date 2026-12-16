@@ -1,21 +1,23 @@
 {
- "versionCode": 37,
+ "versionCode": 39,
  "minCode": 24,
- "versionName": "0.3.21-testnet",
+ "versionName": "0.3.22-testnet",
  "released": "2026-12-16",
- "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.21-testnet.apk",
- "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.21-testnet.apk",
- "sha256": "a5aa70a6fd8f38187b5f67336db19923c120d0d024b47655bdf81c0c02e7a9c5",
+ "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.22-testnet.apk",
+ "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.22-testnet.apk",
+ "sha256": "460eb72801e67492782fa5815f28a9695716ea4bb21ba5af7dc0c959a31daab6",
  "minAndroid": "8.0",
  "notes_zh": [
-  "创世矿工招募改为分批：每批 100 名，一批满了自动开下一批，挖矿首页显示「第 N 批」和本批剩余名额",
-  "修复已领取创世锤的玩家打开挖矿页时，创世卡片先闪一下再消失的问题",
-  "如旧版点「更新」后一直停在「下载并校验中」：关掉弹窗，用手机浏览器打开 hamr.pages.dev/app/ThunderHammer-v0.3.21-testnet.apk 下载后直接覆盖安装，不要先卸载，账号和数据都在"
+  "交易市场新增 HAMR/STX 交易对：玩家之间挂单买卖，手续费每边 1% 不变；这个交易对的买卖要自付 0.01 STX 网络费（撤单仍免费）",
+  "价格、盘口、下单金额和我的资产旁显示「≈ x U」参考估值（测试网按主网币价换算，仅供参考）",
+  "创世矿工卡片不再显示「第 N 批」，只显示剩余名额",
+  "如旧版点「更新」后一直停在「下载并校验中」：关掉弹窗，用手机浏览器打开 hamr.pages.dev/app/ThunderHammer-v0.3.22-testnet.apk 下载后直接覆盖安装，不要先卸载，账号和数据都在"
  ],
  "notes_en": [
-  "Genesis Miners recruiting now runs in batches of 100: when one batch fills, the next opens. The Mine page shows the batch number and slots left",
-  "Fixed the Genesis card flashing for a moment on the Mine page for players who already claimed",
-  "Update stuck? Open hamr.pages.dev/app/ThunderHammer-v0.3.21-testnet.apk in a browser and install over the app (don't uninstall first). Data is kept"
+  "New HAMR/STX pair on the market: player-to-player limit and market orders, same 1% fee per side. Orders on this pair pay a 0.01 STX network fee (cancelling is still free)",
+  "Prices, the order book, order totals and My Assets now show an \"≈ x USDT\" reference value (testnet uses mainnet prices, for reference only)",
+  "The Genesis Miners card no longer shows batch numbers, just the slots left",
+  "Update stuck? Open hamr.pages.dev/app/ThunderHammer-v0.3.22-testnet.apk in a browser and install over the app (don't uninstall first). Data is kept"
  ],
- "sig": "4d175ad0489140d73f36d5b5bab1eef1d047f759c4e97384768398390553d1e6683c13222e0a52c241a2440c93b3c7f6c3c33b2cee660bcc221878ef72221102"
+ "sig": "d0f36478af13518d9ecabd2392470c2e489a7c94ae300333e313449299e9b360f7d36f1a8bafb8539f386f0104259280c8026641a250e4b26066a417c9c47306"
 }
