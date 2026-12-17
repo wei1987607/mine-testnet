@@ -1,21 +1,23 @@
 {
- "versionCode": 42,
+ "versionCode": 43,
  "minCode": 24,
- "versionName": "0.3.25-testnet",
+ "versionName": "0.3.26-testnet",
  "released": "2026-12-17",
- "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.25-testnet.apk",
- "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.25-testnet.apk",
- "sha256": "c921fd8d339eb9363af14c8cd4b1225e1a93ee60a673262332f35ffbffb29da3",
+ "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.26-testnet.apk",
+ "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.26-testnet.apk",
+ "sha256": "ba48a9308130d1c08933176232aa5ea92402dc7f92c2b1c11a246037107f85f3",
  "minAndroid": "8.0",
  "notes_zh": [
-  "更省流量、更不容易「网络繁忙」：App 读取链上数据的次数减少约 80–90%（余额、锤子、矿石等改为约 1 分钟刷新一次，自己发交易后立即刷新），同一个网络下多人同时玩也不容易被限流",
-  "修复：现货挂单累计超过 1000 笔以后，新挂单不显示的问题；已成交 / 已撤的单不再反复读取",
-  "如旧版点「更新」后一直停在「下载并校验中」：关掉弹窗，用手机浏览器打开 hamr.pages.dev/app/ThunderHammer-v0.3.25-testnet.apk 下载后直接覆盖安装，不要先卸载，账号和数据都在"
+  "修复后台挖矿：切到后台或锁屏后算力下降、过一会儿停止挖矿的问题。哈希改由手机原生线程计算，不再被系统网页组件降速；发现新块、提交、等上链在后台也按时进行",
+  "通知栏实时显示算力和本次已出块数，带「停止」按钮",
+  "第一次开挖时引导关闭电池优化，并按手机品牌（OPPO / 一加、小米、华为 / 荣耀、vivo、三星）说明如何允许后台运行；挖矿页「后台被停？设置说明」可随时打开",
+  "如旧版点「更新」后一直停在「下载并校验中」：关掉弹窗，用手机浏览器打开 hamr.pages.dev/app/ThunderHammer-v0.3.26-testnet.apk 下载后直接覆盖安装，不要先卸载，账号和数据都在"
  ],
  "notes_en": [
-  "Lighter on data and fewer \"network busy\" moments: the app reads the chain about 80–90% less often (balances, hammers and ore refresh about once a minute, and right away after your own transactions), so several players on the same network are much less likely to be rate-limited",
-  "Fix: after more than 1,000 spot orders in total, new orders didn't show up. Filled or cancelled orders are no longer re-read",
-  "Update stuck? Open hamr.pages.dev/app/ThunderHammer-v0.3.25-testnet.apk in a browser and install over the app (don't uninstall first). Data is kept"
+  "Fixed background mining: the hash rate dropped and mining stopped a while after switching away or locking the screen. Hashing now runs in native threads, so the system no longer slows it down, and new-block checks, submissions and confirmations keep running in the background",
+  "The notification shows the live hash rate and blocks mined this session, with a Stop button",
+  "On first start the app helps you turn off battery optimisation and shows how to allow background running on your phone (OPPO / OnePlus, Xiaomi, Huawei / Honor, vivo, Samsung); open it any time from \"Stopped in background? Settings\" on the Mine tab",
+  "Update stuck? Open hamr.pages.dev/app/ThunderHammer-v0.3.26-testnet.apk in a browser and install over the app (don't uninstall first). Data is kept"
  ],
- "sig": "fad516d172c9a80cd62b4246657eb48c8d5407d40aba37bb13000d1a77bf325d2488dd4a3f7d7d18d6abe085e92667ed1765bc22ee9bd8ddcf89d78c235dee06"
+ "sig": "6ff77141a081da84e30255319fb00f1591497075cb5e98f2bf24927f79d4d64b1550c2a933f4bea01fcc7c8f9e69aeb8d1d2333d9c0843ea0bc54fa4bb36c70f"
 }
