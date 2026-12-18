@@ -1,23 +1,23 @@
 {
- "versionCode": 43,
+ "versionCode": 46,
  "minCode": 24,
- "versionName": "0.3.26-testnet",
- "released": "2026-12-17",
- "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.26-testnet.apk",
- "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.26-testnet.apk",
- "sha256": "ba48a9308130d1c08933176232aa5ea92402dc7f92c2b1c11a246037107f85f3",
+ "versionName": "0.3.27-testnet",
+ "released": "2026-12-18",
+ "apk": "https://hamr.pages.dev/app/ThunderHammer-v0.3.27-testnet.apk",
+ "mirror": "https://hamr.pages.dev/app/ThunderHammer-v0.3.27-testnet.apk",
+ "sha256": "53cc08a90a59ca10a2c1b646c2cbc69592a220543c7def50bc739f2444ae5cf2",
  "minAndroid": "8.0",
  "notes_zh": [
-  "修复后台挖矿：切到后台或锁屏后算力下降、过一会儿停止挖矿的问题。哈希改由手机原生线程计算，不再被系统网页组件降速；发现新块、提交、等上链在后台也按时进行",
-  "通知栏实时显示算力和本次已出块数，带「停止」按钮",
-  "第一次开挖时引导关闭电池优化，并按手机品牌（OPPO / 一加、小米、华为 / 荣耀、vivo、三星）说明如何允许后台运行；挖矿页「后台被停？设置说明」可随时打开",
-  "如旧版点「更新」后一直停在「下载并校验中」：关掉弹窗，用手机浏览器打开 hamr.pages.dev/app/ThunderHammer-v0.3.26-testnet.apk 下载后直接覆盖安装，不要先卸载，账号和数据都在"
+  "Lv6 雷神锤在挖矿详情和锤子详情里显示正确的倍率 ×8（之前误显示为 ×1 或「—」；实际出块一直按 8 倍计算，只是显示错）",
+  "挖矿中换锤、升级或合成后，马上按新锤子的倍率继续挖，不用再等到下一块",
+  "后台挖矿：切到后台或锁屏后哈希由手机原生线程计算，不再降速或停止；通知栏实时显示算力和本次出块数",
+  "如旧版点「更新」后一直停在「下载并校验中」：关掉弹窗，用手机浏览器打开 hamr.pages.dev/app/ThunderHammer-v0.3.27-testnet.apk 下载后直接覆盖安装，不要先卸载，账号和数据都在"
  ],
  "notes_en": [
-  "Fixed background mining: the hash rate dropped and mining stopped a while after switching away or locking the screen. Hashing now runs in native threads, so the system no longer slows it down, and new-block checks, submissions and confirmations keep running in the background",
-  "The notification shows the live hash rate and blocks mined this session, with a Stop button",
-  "On first start the app helps you turn off battery optimisation and shows how to allow background running on your phone (OPPO / OnePlus, Xiaomi, Huawei / Honor, vivo, Samsung); open it any time from \"Stopped in background? Settings\" on the Mine tab",
-  "Update stuck? Open hamr.pages.dev/app/ThunderHammer-v0.3.26-testnet.apk in a browser and install over the app (don't uninstall first). Data is kept"
+  "Lv6 Thor hammers now show the right multiplier (×8) in Mining details and hammer details; it showed ×1 or \"—\". Mining was always at 8×",
+  "Equip, upgrade or fuse a hammer while mining: the new multiplier now applies right away, not at the next block",
+  "Background mining runs in native threads: no slow-down or stop in the background or with the screen locked; live hash rate in the notification",
+  "Update stuck? Open hamr.pages.dev/app/ThunderHammer-v0.3.27-testnet.apk in a browser and install over the app (don't uninstall first). Data is kept"
  ],
- "sig": "6ff77141a081da84e30255319fb00f1591497075cb5e98f2bf24927f79d4d64b1550c2a933f4bea01fcc7c8f9e69aeb8d1d2333d9c0843ea0bc54fa4bb36c70f"
+ "sig": "1da02db47380f2ce7136bb09aa4cc6da4cdb21c4e47dadca9337757b85e1bc9d3952d3b438914bdbf264687b40b9956bc8fdf82a9cf6b534d1e80206b27ffe00"
 }
